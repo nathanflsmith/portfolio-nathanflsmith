@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nathan Smith - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Nathan Smith</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="blog.html" class="nav-link">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="public/index.html" class="nav-link">Notes</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line">Hi, I'm</span>
+                        <span class="title-line highlight">Nathan Smith</span>
+                        <span class="title-line">Computer Systems Technician</span>
+                    </h1>
+                    <p class="hero-description">
+                        Passionate tech guy based in Niagara, Canada. <br>
+                        Currently pursuing Computer Systems Technician studies while building 
+                        humble projects and trying to find the limits of tech (hint: there are none).
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="code-animation">
+                        <div class="code-line">
+                            <span class="code-keyword">const</span>
+                            <span class="code-variable">nathan</span>
+                            <span class="code-operator">=</span>
+                            <span class="code-string">"innovator"</span>
+                        </div>
+                        <div class="code-line">
+                            <span class="code-keyword">function</span>
+                            <span class="code-function">buildFuture</span>
+                            <span class="code-bracket">()</span>
+                            <span class="code-bracket">{</span>
+                        </div>
+                        <div class="code-line indent">
+                            <span class="code-keyword">return</span>
+                            <span class="code-variable">nathan</span>
+                            <span class="code-operator">+</span>
+                            <span class="code-string">" + code + passion"</span>
+                        </div>
+                        <div class="code-line">
+                            <span class="code-bracket">}</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Get to know the person behind the code</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="about-card">
+                        <h3>My Journey</h3>
+                        <p>
+                            I'm a Computer Systems Technician student with a deep passion for technology, 
+                            scripting, and creative problem-solving. Based in the Niagara region, 
+                            I spend my time exploring the relation of hardware and software.
+                        </p>
+                        <div class="achievement-highlight">
+                            <strong>🏆 Bronze Award Winner</strong> - <a href="https://www.skillsontario.com/files/www/Results/2022_Results.pdf" target="_blank" rel="noopener">Skills Ontario Computer Coding Competition 2022</a>
+                            <em>(Qualified by placing 1st in NCDSB Skills Competition as a Grade 9 against other grades)</em>
+                        </div>
+                    </div>
+                    <div class="about-card">
+                        <h3>My Hobbies</h3>
+                        <p>
+                            Tech-wise, I love modding and tinkering with hardware.
+                            I enjoy spending my personal computer time discovering innovative ways to use technology to make everyday tasks easier and more enjoyable.
+                            I love walking trails, learning new things, and spending quality time with those I care about.
+                            I also prioritize staying healthy, whether that's going for long walks, hitting the gym, or taking a moment to just breathe. 
+                            I think it's important to appreciate the small things in life, like a beautiful sunset, or a laugh with friends. 
+                            Moments like these are what keeps me grounded and inspired.
+                        </p>
+                    </div>
+                    <div class="about-card">
+                        <h3>My Vision</h3>
+                        <p>
+                            I believe technology should be accessible, fun, and empowering. My goal is to 
+                            bridge the gap between complex systems and everyday users, creating solutions 
+                            that are both powerful and intuitive.
+                        </p>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">3+</div>
+                        <div class="stat-label">Years Coding</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label">Mods Created</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Ideas in Progress</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">A showcase of my latest work and experiments</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="coding">
+                    <div class="project-image">
+                        <img src="src/images/shopping-cart.png" alt="Shopping Cart Project" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://vortex2wenty.github.io/" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/Vortex2wenty/shopping-cart" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">E-Commerce Shopping Cart</h3>
+                        <p class="project-description">
+                            A fully functional e-commerce shopping cart built with React. Features product catalog, 
+                            cart management, and responsive design with modern UI components.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag project-date">2021</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="coding">
+                    <div class="project-image">
+                        <img src="src/images/rockpaperscissors.png" alt="Rock Paper Scissors Game" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://vortex2wenty.github.io/rockpaperscissors" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/Vortex2wenty/rockpaperscissors" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Rock Paper Scissors Game</h3>
+                        <p class="project-description">
+                            Interactive web-based Rock Paper Scissors game with score tracking and animations. 
+                            Built with vanilla JavaScript and features a clean, modern interface.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag project-date">2021</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="coding">
+                    <div class="project-image">
+                        <img src="src/images/cv-project.png" alt="CV Project" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://vortex2wenty.github.io/cv-project" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/Vortex2wenty/cv-project" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Interactive CV Website</h3>
+                        <p class="project-description">
+                            A dynamic CV website showcasing professional experience and skills. Features 
+                            interactive elements, smooth animations, and responsive design.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag project-date">2021</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="coding">
+                    <div class="project-image">
+                        <img src="src/images/restaurant.png" alt="Restaurant Website" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://vortex2wenty.github.io/restaurant" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/Vortex2wenty/restaurant" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Restaurant Website</h3>
+                        <p class="project-description">
+                            A beautiful restaurant website with menu display, contact information, and 
+                            reservation system. Features modern design and mobile responsiveness.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag project-date">2021</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="coding">
+                    <div class="project-image">
+                        <img src="src/images/library.png" alt="Library Management System" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://vortex2wenty.github.io/library" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/Vortex2wenty/library" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Library Management System</h3>
+                        <p class="project-description">
+                            A comprehensive library management system for tracking books, borrowers, and 
+                            transactions. Features search functionality and data persistence.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag project-date">2021</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="coding">
+                    <div class="project-image">
+                        <img src="src/images/apple-page.png" alt="Apple Clone Page" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://vortex2wenty.github.io/apple-page" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/Vortex2wenty/apple-page" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Apple Website Clone</h3>
+                        <p class="project-description">
+                            A pixel-perfect clone of Apple's retro website homepage featuring their signature 
+                            design elements, and iconic skeuomorphic layout.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag project-date">2021</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="projects-footer">
+                <p>Want to see more projects? Check out my <a href="archived-projects.html" class="archive-link">archived projects</a> for additional work including Todo App and more!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Technologies</h2>
+                <p class="section-subtitle">Tools and technologies I work with</p>
+            </div>
+            <div class="skills-content">
+                <div class="skills-category">
+                    <h3 class="category-title">Programming Languages</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-js-square"></i>
+                            </div>
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" data-level="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-python"></i>
+                            </div>
+                            <span class="skill-name">Python</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" data-level="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-java"></i>
+                            </div>
+                            <span class="skill-name">Java</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" data-level="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-cuttlefish"></i>
+                            </div>
+                            <span class="skill-name">C++</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" data-level="70"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-html5"></i>
+                            </div>
+                            <span class="skill-name">HTML/CSS</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" data-level="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-php"></i>
+                            </div>
+                            <span class="skill-name">PHP</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" data-level="65"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3 class="category-title">Frameworks & Tools</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-react"></i>
+                            </div>
+                            <span class="skill-name">React</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" data-level="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-node-js"></i>
+                            </div>
+                            <span class="skill-name">Node.js</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" data-level="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-git-alt"></i>
+                            </div>
+                            <span class="skill-name">Git</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" data-level="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-docker"></i>
+                            </div>
+                            <span class="skill-name">Docker</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" data-level="70"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <span class="skill-name">SQL</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" data-level="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-linux"></i>
+                            </div>
+                            <span class="skill-name">Linux</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" data-level="85"></div>
+                            </div>
+                        </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <span class="skill-name">Ruby on Rails</span>
+                        <div class="skill-level">
+                            <div class="skill-bar" data-level="65"></div>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3 class="category-title">Specialties</h3>
+                    <div class="specialties-grid">
+                        <div class="specialty-item">
+                            <i class="fas fa-code"></i>
+                            <span>Web Development</span>
+                        </div>
+                        <div class="specialty-item">
+                            <i class="fas fa-gamepad"></i>
+                            <span>Game Modding</span>
+                        </div>
+                        <div class="specialty-item">
+                            <i class="fas fa-microchip"></i>
+                            <span>Hardware Tinkering</span>
+                        </div>
+                        <div class="specialty-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Mobile Development</span>
+                        </div>
+                        <div class="specialty-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>System Security</span>
+                        </div>
+                        <div class="specialty-item">
+                            <i class="fas fa-network-wired"></i>
+                            <span>Network Administration</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's Connect</h2>
+                <p class="section-subtitle">I'm open to anything, please reach out about any inquiries!</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>Niagara, Canada</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>nathan.smith@example.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-discord"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Nathan Smith. All rights reserved.</p>
+                <p>Built with passion and lots of coffee ☕</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
